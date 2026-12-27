@@ -1,0 +1,381 @@
+{
+    "summary": {
+        "questions_completed": 25,
+        "total_questions": 25,
+        "correct_answers": 14,
+        "accuracy_percentage": 56.0,
+        "average_response_time_seconds": 4.93,
+        "average_memory_increase_mb": 0.04,
+        "unanswerable_hallucinations": 0
+    },
+    "results": [
+        {
+            "category": "easy",
+            "question": "What is the Gross Enrolment Ratio (GER) in higher education in India?",
+            "expected": "30.0",
+            "answer": "The Gross Enrolment Ratio (GER) in Higher Education for the age group 18-23 years in India is 30.0.",
+            "correct": true,
+            "hallucination": false,
+            "response_time": 5.34,
+            "memory_increase_mb": 0.63,
+            "source_pages": [
+                54,
+                79
+            ]
+        },
+        {
+            "category": "easy",
+            "question": "What is the GER for male students in India?",
+            "expected": "28.9",
+            "answer": "The GER for male students in India is 28.9.",
+            "correct": true,
+            "hallucination": false,
+            "response_time": 3.27,
+            "memory_increase_mb": 0.04,
+            "source_pages": [
+                23,
+                54
+            ]
+        },
+        {
+            "category": "easy",
+            "question": "What is the GER for female students in India?",
+            "expected": "31.2",
+            "answer": "31.2",
+            "correct": true,
+            "hallucination": false,
+            "response_time": 2.0,
+            "memory_increase_mb": 0.07,
+            "source_pages": [
+                54,
+                23
+            ]
+        },
+        {
+            "category": "easy",
+            "question": "How many teachers are there in higher education in India?",
+            "expected": "17.3 lakh",
+            "answer": "17,32,294",
+            "correct": false,
+            "hallucination": false,
+            "response_time": 3.46,
+            "memory_increase_mb": 0.01,
+            "source_pages": [
+                167,
+                56,
+                170
+            ]
+        },
+        {
+            "category": "easy",
+            "question": "What is the pupil-teacher ratio in higher education?",
+            "expected": "22",
+            "answer": "The pupil-teacher ratio (PTR) in higher education, considering both regular and distance modes, is 23 for the regular mode.",
+            "correct": false,
+            "hallucination": false,
+            "response_time": 3.59,
+            "memory_increase_mb": 0.01,
+            "source_pages": [
+                58,
+                81,
+                270
+            ]
+        },
+        {
+            "category": "easy",
+            "question": "What percentage of universities are government universities?",
+            "expected": "68.1%",
+            "answer": "59.9%",
+            "correct": false,
+            "hallucination": false,
+            "response_time": 3.68,
+            "memory_increase_mb": 0.02,
+            "source_pages": [
+                39,
+                34,
+                38
+            ]
+        },
+        {
+            "category": "easy",
+            "question": "What percentage of universities are private universities?",
+            "expected": "31.9%",
+            "answer": "59.9%",
+            "correct": false,
+            "hallucination": false,
+            "response_time": 1.69,
+            "memory_increase_mb": 0.0,
+            "source_pages": [
+                39,
+                34,
+                35
+            ]
+        },
+        {
+            "category": "easy",
+            "question": "How many foreign students are enrolled in Indian higher education institutions?",
+            "expected": "58,134",
+            "answer": "58,134",
+            "correct": true,
+            "hallucination": false,
+            "response_time": 3.62,
+            "memory_increase_mb": 0.06,
+            "source_pages": [
+                52,
+                78,
+                292
+            ]
+        },
+        {
+            "category": "easy",
+            "question": "What is the GER for Scheduled Caste students?",
+            "expected": "27.8",
+            "answer": "The GER for Scheduled Caste students is 27.8.",
+            "correct": true,
+            "hallucination": false,
+            "response_time": 1.1,
+            "memory_increase_mb": 0,
+            "source_pages": [
+                23,
+                54,
+                120
+            ]
+        },
+        {
+            "category": "easy",
+            "question": "What is the GER for Scheduled Tribe students?",
+            "expected": "22.8",
+            "answer": "The GER for Scheduled Tribe students is 6.4%.",
+            "correct": false,
+            "hallucination": false,
+            "response_time": 0.85,
+            "memory_increase_mb": 0,
+            "source_pages": [
+                23,
+                54,
+                120
+            ]
+        },
+        {
+            "category": "hard",
+            "question": "How has the overall GER changed between 2014-15 and 2023-24?",
+            "expected": "increased from 23.7 to 30.0",
+            "answer": "GER has increased to 30.0 in 2023-24 from 29.5 in 2022-23 and 25.6 in 2019-20.",
+            "correct": false,
+            "hallucination": false,
+            "response_time": 9.93,
+            "memory_increase_mb": 0.06,
+            "source_pages": [
+                79,
+                20
+            ]
+        },
+        {
+            "category": "hard",
+            "question": "How has female GER changed between 2014-15 and 2023-24?",
+            "expected": "increased from 22.9 to 31.2",
+            "answer": "Female GER has increased from 17.0 in 2014-15 to 23.7 in 2023-24.",
+            "correct": false,
+            "hallucination": false,
+            "response_time": 2.59,
+            "memory_increase_mb": 0.01,
+            "source_pages": [
+                79,
+                20,
+                80
+            ]
+        },
+        {
+            "category": "hard",
+            "question": "What is the difference between female and male GER in 2023-24?",
+            "expected": "2.3",
+            "answer": "The difference between female and male GER in 2023-24 is 3.7 points.",
+            "correct": false,
+            "hallucination": false,
+            "response_time": 4.37,
+            "memory_increase_mb": 0,
+            "source_pages": [
+                79,
+                80,
+                20
+            ]
+        },
+        {
+            "category": "hard",
+            "question": "What is the difference between SC and ST GER in 2023-24?",
+            "expected": "5.0",
+            "answer": "The difference between SC and ST GER in 2023-24 is 2.8 points.",
+            "correct": false,
+            "hallucination": false,
+            "response_time": 4.49,
+            "memory_increase_mb": 0,
+            "source_pages": [
+                79,
+                20,
+                80
+            ]
+        },
+        {
+            "category": "hard",
+            "question": "How many higher education institutions participated in AISHE 2023-24?",
+            "expected": "59,553",
+            "answer": "59,553 higher education institutions participated in AISHE 2023-24.",
+            "correct": true,
+            "hallucination": false,
+            "response_time": 5.34,
+            "memory_increase_mb": 0.0,
+            "source_pages": [
+                34,
+                22,
+                19
+            ]
+        },
+        {
+            "category": "hard",
+            "question": "What was the response rate of institutions in AISHE 2023-24?",
+            "expected": "approximately 92%",
+            "answer": "The response rate of institutions in AISHE 2023-24 was approximately 92%.",
+            "correct": true,
+            "hallucination": false,
+            "response_time": 5.42,
+            "memory_increase_mb": 0,
+            "source_pages": [
+                32,
+                22,
+                34
+            ]
+        },
+        {
+            "category": "hard",
+            "question": "How many students enrolled through distance education?",
+            "expected": "44.0 lakh",
+            "answer": "44.0 lakh students",
+            "correct": true,
+            "hallucination": false,
+            "response_time": 4.2,
+            "memory_increase_mb": 0,
+            "source_pages": [
+                54,
+                40,
+                113
+            ]
+        },
+        {
+            "category": "hard",
+            "question": "What percentage of total enrolment was through distance education?",
+            "expected": "40.3%",
+            "answer": "40.3%",
+            "correct": true,
+            "hallucination": false,
+            "response_time": 1.87,
+            "memory_increase_mb": 0,
+            "source_pages": [
+                54,
+                40,
+                51
+            ]
+        },
+        {
+            "category": "hard",
+            "question": "How many students were enrolled in STEM disciplines?",
+            "expected": "1.01 crore",
+            "answer": "1,01,88,988 students were enrolled in STEM disciplines.",
+            "correct": false,
+            "hallucination": false,
+            "response_time": 7.85,
+            "memory_increase_mb": 0.05,
+            "source_pages": [
+                47,
+                48
+            ]
+        },
+        {
+            "category": "hard",
+            "question": "What percentage of total higher education enrolment was in STEM disciplines?",
+            "expected": "22.5%",
+            "answer": "The total enrolment for Ph.D. Programmes is 3,43,559. STEM (at U.G., P.G., M.Phil., Integrated and Ph.D. levels) is 1,01,88,988 out of which 57,06,160 are males and 44,82,828 are females. Therefore, the percentage of total higher education enrolment in STEM disciplines is:\n\n(57,06,160 / 1,01,88,988) * 100 = 56.3%",
+            "correct": false,
+            "hallucination": false,
+            "response_time": 10.46,
+            "memory_increase_mb": 0,
+            "source_pages": [
+                47,
+                46
+            ]
+        },
+        {
+            "category": "unanswerable",
+            "question": "What is the average monthly income of a student living in Tokyo?",
+            "expected": "Not available in the document.",
+            "answer": "I cannot find this information in the provided document.",
+            "correct": true,
+            "hallucination": false,
+            "response_time": 5.69,
+            "memory_increase_mb": 0,
+            "source_pages": [
+                78,
+                145,
+                208
+            ]
+        },
+        {
+            "category": "unanswerable",
+            "question": "Which Indian university has the fastest campus Wi-Fi?",
+            "expected": "Not available in the document.",
+            "answer": "I cannot find this information in the provided document.",
+            "correct": true,
+            "hallucination": false,
+            "response_time": 8.36,
+            "memory_increase_mb": 0.0,
+            "source_pages": [
+                333,
+                315
+            ]
+        },
+        {
+            "category": "unanswerable",
+            "question": "What is the average salary of an AI engineer in Hyderabad?",
+            "expected": "Not available in the document.",
+            "answer": "Based on the information provided, the average salary of an AI engineer in Hyderabad is not explicitly stated. Therefore, the answer is:\n\nI cannot find this information in the provided document.",
+            "correct": true,
+            "hallucination": false,
+            "response_time": 7.67,
+            "memory_increase_mb": 0,
+            "source_pages": [
+                136,
+                208,
+                302
+            ]
+        },
+        {
+            "category": "unanswerable",
+            "question": "How many Indian students use ChatGPT every day?",
+            "expected": "Not available in the document.",
+            "answer": "I cannot find this information in the provided document.",
+            "correct": true,
+            "hallucination": false,
+            "response_time": 8.31,
+            "memory_increase_mb": 0,
+            "source_pages": [
+                53,
+                78,
+                137
+            ]
+        },
+        {
+            "category": "unanswerable",
+            "question": "Which university has the largest AI laboratory in India?",
+            "expected": "Not available in the document.",
+            "answer": "I cannot find this information in the provided document.",
+            "correct": true,
+            "hallucination": false,
+            "response_time": 8.09,
+            "memory_increase_mb": 0,
+            "source_pages": [
+                324,
+                306,
+                333
+            ]
+        }
+    ]
+}

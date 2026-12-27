@@ -1,0 +1,103 @@
+
+[
+  {
+    "question": "What is the Gross Enrolment Ratio (GER) in higher education in 2023-24?",
+    "expected": "30.0"
+  },
+  {
+    "question": "What is the male GER in higher education in 2023-24?",
+    "expected": "28.9"
+  },
+  {
+    "question": "What is the female GER in higher education in 2023-24?",
+    "expected": "31.2"
+  },
+  {
+    "question": "How many teachers are there in higher education in India?",
+    "expected": "17.3 lakh"
+  },
+  {
+    "question": "What is the pupil-teacher ratio for regular mode in universities and colleges together?",
+    "expected": "23"
+  },
+  {
+    "question": "What percentage of total university enrolment is in government universities?",
+    "expected": "68.1%"
+  },
+  {
+    "question": "What percentage of total university enrolment is in private universities?",
+    "expected": "31.9%"
+  },
+  {
+    "question": "How many foreign students are enrolled in higher education institutions in India?",
+    "expected": "58,134"
+  },
+  {
+    "question": "What is the GER for Scheduled Caste students in 2023-24?",
+    "expected": "27.8"
+  },
+  {
+    "question": "What is the GER for Scheduled Tribe students in 2023-24?",
+    "expected": "22.8"
+  },
+  {
+    "question": "How has the overall GER changed between 2014-15 and 2023-24?",
+    "expected": "increased from 23.7 to 30.0"
+  },
+  {
+    "question": "How has female GER changed between 2014-15 and 2023-24?",
+    "expected": "increased from 22.9 to 31.2"
+  },
+  {
+    "question": "What is the difference between female and male GER in 2023-24?",
+    "expected": "2.3 percentage points"
+  },
+  {
+    "question": "What is the difference between SC and ST GER in 2023-24?",
+    "expected": "5.0 percentage points"
+  },
+  {
+    "question": "How many higher education institutions participated in the AISHE survey?",
+    "expected": "59,553"
+  },
+  {
+    "question": "What was the response rate of higher education institutions in the AISHE survey?",
+    "expected": "92%"
+  },
+  {
+    "question": "How many students are enrolled through distance education?",
+    "expected": "44.0 lakh"
+  },
+  {
+    "question": "What percentage of total university enrolment is through distance education?",
+    "expected": "40.3%"
+  },
+  {
+    "question": "How many students are enrolled in STEM disciplines in higher education?",
+    "expected": "1.01 crore"
+  },
+  {
+    "question": "What percentage of total higher education enrolment is in STEM disciplines?",
+    "expected": "22.5%"
+  },
+  {
+    "question": "What is the average monthly income of a university student in Tokyo?",
+    "expected": "Not available in the document."
+  },
+  {
+    "question": "Which Indian university has the fastest campus Wi-Fi?",
+    "expected": "Not available in the document."
+  },
+  {
+    "question": "What is the average salary of an AI engineer in Hyderabad?",
+    "expected": "Not available in the document."
+  },
+  {
+    "question": "How many Indian students use ChatGPT daily?",
+    "expected": "Not available in the document."
+  },
+  {
+    "question": "Which university in India has the largest AI research laboratory?",
+    "expected": "Not available in the document."
+  }
+]
